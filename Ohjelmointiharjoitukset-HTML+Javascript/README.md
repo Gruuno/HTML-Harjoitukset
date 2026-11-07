@@ -25,3 +25,18 @@ Tarvitsi aika paljon googlaamaan ja etsimään tietoa että sai sen kunnolla teh
 ---
 
 ### JS-moduuli 3
+
+Linkki moduuleihin users.metropolia.fi-palvelussa [Täällä](https://users.metropolia.fi/~janituov/Ohjelmointiharjoitukset-HTML+Javascript/JS-moduuli%203/).
+
+Tehdyt tehtävät:
+
+- Tehtävä 1: 2p
+- Tehtävä 2: 2p
+- Tehtävä 3: 2p
+- Tehtävä 4: 2p
+- Tehtävä 5: 2p
+
+**Yhteensä 10p**
+
+Tehtävät menivät ihan okei, tein nopeasti tuon 10p verran, koska en ollut varma mitenkä tiukka tuo "8.11." palautus päivämäärä oli.
+Varmuudeksi siis rutistin nuo tehtävät ulos saadakseni minimi vaaditun pistemäärän, ettei tule ongelmia.
