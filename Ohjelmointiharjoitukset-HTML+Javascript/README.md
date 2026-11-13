@@ -40,3 +40,17 @@ Tehdyt tehtävät:
 
 Tehtävät menivät ihan okei, tein nopeasti tuon 10p verran, koska en ollut varma mitenkä tiukka tuo "8.11." palautus päivämäärä oli.
 Varmuudeksi siis rutistin nuo tehtävät ulos saadakseni minimi vaaditun pistemäärän, ettei tule ongelmia.
+
+### JS-moduuli 4
+
+Linkki moduuleihin users.metropolia palvelussa [Täällä](https://users.metropolia.fi/~janituov/Ohjelmointiharjoitukset-HTML+Javascript/JS-moduuli%204/)
+
+Tehdyt tehtävät:
+
+- Tehtävä 7: 2p
+- Tehtävä 8: 4p
+- Tehtävä 9: 4p
+
+**Yhteensä 10p**
+
+Tehtävät menivät minusta oikein helposti. Konsepti on uusi, mutta idea on kuitenkin aikalailla samaa asiaa mitä ollaa jo käyty läpi.
