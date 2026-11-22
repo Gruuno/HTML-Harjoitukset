@@ -54,3 +54,18 @@ Tehdyt tehtävät:
 **Yhteensä 10p**
 
 Tehtävät menivät minusta oikein helposti. Konsepti on uusi, mutta idea on kuitenkin aikalailla samaa asiaa mitä ollaa jo käyty läpi.
+
+---
+
+## Python & Flask server
+
+Linkki moduuleihin users.metropolia.fi-palvelussa [Täällä](https://users.metropolia.fi/~janituov/Ohjelmointiharjoitukset-HTML+Javascript/Python%20&%20Flask%20server/)
+
+Tehdyt tehtävät:
+
+- Tehtävä 2: 10p
+
+**Yhteensä 10p**
+
+Tehtävä meni suht koht hyvin, aika paljon piti kyllä kattoa tietoa netistä ja käydä läpi oppi materiaalia.
+Jos jaksaa/kerkee, voisi varmaan käydä nuo kaksi muutakin tehtävää läpi, näytti ihan kiinnostavilta.
