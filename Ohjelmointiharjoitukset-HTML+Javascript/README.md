@@ -69,3 +69,20 @@ Tehdyt tehtävät:
 
 Tehtävä meni suht koht hyvin, aika paljon piti kyllä kattoa tietoa netistä ja käydä läpi oppi materiaalia.
 Jos jaksaa/kerkee, voisi varmaan käydä nuo kaksi muutakin tehtävää läpi, näytti ihan kiinnostavilta.
+
+---
+
+## JS-Moduuli 5
+
+Linkki moduuleihin users.metropolia.fi-palvelussa [Täällä](https://users.metropolia.fi/~janituov/Ohjelmointiharjoitukset-HTML+Javascript/JS-moduuli%205/)
+
+Tehdyt tehtävät:
+
+- Tehtävä 1: 2p
+- Tehtävä 2: 3p
+- Tehtävä 3: 7p
+
+**Yhteensä 12p**
+
+Eka ja toka tehtävät olivat suht koht helppoja, mutta kolmannessa tosiaan piti aika paljon käydä eri materiaaleja läpi ja kattoa tietoa.
+Mutta muuten tehtävät menivät ihan hyvin minusta. Tämä on toinen tehtävä paketti mistä voisi tehdä enemmänkin tehtäviä kun kerkee.
